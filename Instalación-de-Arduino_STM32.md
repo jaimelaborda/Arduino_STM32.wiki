@@ -55,3 +55,5 @@ Una vez instalado todo lo anterior, estamos preparados para cargar un sketch en 
 - El puerto COM se crea virtualmente al instalar el bootloader y no debe ser modificado.
 
 Con todo esto deberías estar listo para cargar tus programas desde Arduino IDE. ¡Prueba a cargar un *Hola mundo*!
+
+- Video de instalación (inglés): [https://www.youtube.com/watch?v=-zwGnytGT8M](https://www.youtube.com/watch?v=-zwGnytGT8M)
