@@ -43,6 +43,8 @@ La placa que nos atañe en este tutorial, es compatible con dicho protocolo, y l
 
 Una vez instalado todo lo anterior, estamos preparados para cargar un sketch en Arduino IDE. En este tutorial se describe la manera de hacerlo para una placa *STM32F103C* genérica como la de la imagen, que se puede encontrar a precios irrisorios en tu tienda china favorita. Para más información sobre otra placa consultar la [Wiki original](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki).
 
+![](https://github.com/jaimelaborda/Arduino_STM32/blob/master/wiki_img/stm32f103c_board.jpg)
+
 - En el menu Herramientas, seleccionar la Placa *Generic STM32F103C* 
 - Selecciona tu modelo 64kB o 128kB de ROM. Esto lo puedes consultar buscando el [datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/33/d4/6f/1d/df/0b/4c/6d/CD00161566.pdf/files/CD00161566.pdf/jcr:content/translations/en.CD00161566.pdf) de tu chip en concreto.
 - Como *Upload Method* selecciona STM32duino Bootloader* si lo vas a programar mediante USB-DFU como describe el manual. Para ello deberás haber cargado previamente el Bootloader de STM32duino para tu placa ya que por defecto no viene con el bootloader instalado. En [esta página de la Wiki](link) se describe como instalar el bootloader para la STM32F103C generic.
