@@ -21,7 +21,7 @@ Esto instalará el *toolchain* original de Arduino para micros de 32 bits basado
 
 - Descomprimir el .zip y renombrar a *Arduino_STM32*. Quitar el *-master*
 
-- Copiar la carpeta *Arduino_STM* en *Documents/Arduino/hardware* (Nota: Si la carpeta *hardwarwe* no existe dentro de *Arduino*, crearla).
+- Copiar la carpeta *Arduino_STM* en *Documents/Arduino/hardware* (Nota: Si la carpeta *hardware* no existe dentro de *Arduino*, crearla).
 
 - Reiniciar Arduino para observar los cambios
 
@@ -48,6 +48,7 @@ Una vez instalado todo lo anterior, estamos preparados para cargar un sketch en 
 
 - En el menu Herramientas, seleccionar la Placa *Generic STM32F103C* 
 - Selecciona tu modelo 64kB o 128kB de ROM. Esto lo puedes consultar buscando el [datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/33/d4/6f/1d/df/0b/4c/6d/CD00161566.pdf/files/CD00161566.pdf/jcr:content/translations/en.CD00161566.pdf) de tu chip en concreto.
+*Nota: El *STM32F103C**8xx*** corresponde a la versión de 64KB, mientras que el *STM32F103C**Bxx*** corresponde a la versión de 128KB. Lo más probable es que tu placa sea de 64KB.
 - Como *Upload Method* selecciona STM32duino Bootloader* si lo vas a programar mediante USB-DFU como describe el manual. Para ello deberás haber cargado previamente el Bootloader de STM32duino para tu placa ya que por defecto no viene con el bootloader instalado. En [esta página de la Wiki](link) se describe como instalar el bootloader para la STM32F103C generic.
 
 *Nota: Adicionalmente, esta placa se puede programar mediante un convertidor USB-Serie para grabar los sketches en flash o incluso con el programador propietario de STM, el ST-Link. (Existen versiones compatibles ~~copias chinas~~ muy baratas por Internet). Consulta la página donde se describen [otros métodos de programación](link).
